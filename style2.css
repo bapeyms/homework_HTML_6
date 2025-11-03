@@ -1,0 +1,42 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.site{
+    display: flex;
+    gap: 30px;
+}
+.text{
+    margin-left: 2em;
+    flex: 4;
+}
+.photos{
+    flex: 1;
+    margin-top: 2em;
+    margin-right: 2em;
+}
+.photos .desc{
+    color: whitesmoke;
+    text-align: right;
+    padding-right: 0.5em;
+}
+.ph{
+    background-color: rgba(35, 35, 107, 0.838);
+    border-radius: 1em;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin-bottom: 1em;
+    padding-bottom: 1em;
+}
+.ph img{
+    border-top-left-radius: 1em;
+    border-top-right-radius: 1em;
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+}
+.aboutcat{
+    margin-bottom: 2em;
+}
